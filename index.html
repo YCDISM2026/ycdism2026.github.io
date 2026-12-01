@@ -216,7 +216,7 @@ td.note{color:var(--dim);font-size:13px}
 <div class="topbar">
   <div class="wrap topbar-in">
     <div class="brand">
-      <b>YCDISM</b><span class="ver mono">2026.11.28.1 · 正式版</span>
+      <b>YCDISM</b><span class="ver mono">2026.11.30.1 · 正式版</span>
     </div>
     <nav class="topacts">
       <a href="#intro">前世今生</a>
@@ -251,16 +251,16 @@ td.note{color:var(--dim);font-size:13px}
         <div class="stat"><b class="mono">36 项</b><span>主程序核心功能菜单</span></div>
         <div class="stat"><b class="mono">Win10 / 11</b><span>面向离线映像制作</span></div>
         <div class="stat"><b class="mono">装载 → 处理 → 输出</b><span>一条链路走完定制流程</span></div>
-        <div class="stat"><b class="mono"><span id="busuanzi_value_site_pv">-</span>&nbsp;68290次访问 · <span id="busuanzi_value_site_uv">-</span>&nbsp;第68<b class="mono" style="color: rgb(31, 41, 55);">29</b>1位访客</b><span class="">本站累计统计，数据来自第三方计数</span></div>
+        <div class="stat"><b class="mono"><span id="busuanzi_value_site_pv">-</span>&nbsp;181290次访问 · <span id="busuanzi_value_site_uv">-</span>&nbsp;第181<b class="mono" style="color: rgb(31, 41, 55);">29</b>1位访客</b><span class="">本站累计统计，数据来自第三方计数</span></div>
       </div>
     </div>
   </section>
 
   <section class="sec" id="shot">
-    <div class="sec-head"><h2>主界面示意</h2><span class="hint">上方为当前系统与当前装载信息，中部为功能菜单，下方为运行日志，黄色标识代表仅供极限精简爱好者专用选项。</span></div>
+    <div class="sec-head"><h2>主界面示意</h2></div>
     <figure class="shot">
       <img src="assets/YCDISM.png" alt="YCDISM 2026 正式版 主界面" loading="lazy" class="">
-      <figcaption>第一行是当前系统，第二行是已装载的映像，架构、语言、版本都随映像走；功能按处理阶段分组，本轮已执行过的项会在界面上标记；底部日志逐条给出进度与结果，结束时汇总成功与失败情况。</figcaption>
+      <figcaption><br></figcaption>
     </figure>
   </section>
 
@@ -454,7 +454,7 @@ td.note{color:var(--dim);font-size:13px}
       <div class="tool-row"><div class="tn">YCPack</div><p class="td">独立打包工具，由主程序调用，负责映像重命名、纯净导出、标准 ISO / ESD 封装、官方 ESD 转 ISO，以及映像解密与自制映像加密。</p></div>
       <div class="tool-row"><div class="tn">YCTB</div><p class="td">任务栏图标居中与透明的运行时组件，托盘右键开关，随定制映像部署后在目标机运行。</p></div>
       <div class="tool-row"><div class="tn">YCCTX</div><p class="td">内嵌于映像的右键辅助菜单程序。</p></div>
-      <div class="tool-row"><div class="tn">YCSXSBDC</div><p class="td">独家用C++编写的WinSxS 组件存储（已禁用和备份数据）解析并移除程序</p></div>
+      <div class="tool-row"><div class="tn">WimMaster</div><p class="td">独家用C++编写的libwim+wimgapi映像工具</p></div>
       <div class="tool-row"><div class="tn">YcSxSExp</div><p class="td">加密SXS清单提取工具</p></div>
     </div>
     <p class="tools-note">YCPack 内的处理项依次为：重新命名映像、导出纯净映像、打包标准 ISO、打包标准 ESD、官方 ESD 转 ISO、官方映像解密、自制映像加密。</p>
@@ -775,6 +775,7 @@ td.note{color:var(--dim);font-size:13px}
 
 
 <script async="" src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
+
 
 
 
