@@ -216,7 +216,7 @@ td.note{color:var(--dim);font-size:13px}
 <div class="topbar">
   <div class="wrap topbar-in">
     <div class="brand">
-      <b>YCDISM</b><span class="ver mono">2026.12.5.0 · 正式版</span>
+      <b>YCDISM</b><span class="ver mono">2026.12.7.0 · 正式版</span>
     </div>
     <nav class="topacts">
       <a href="#intro">前世今生</a>
@@ -342,7 +342,7 @@ td.note{color:var(--dim);font-size:13px}
           <p>从本地选择映像或安装镜像，识别其中的系统索引与版本信息，完成装载后进入可定制状态。</p>
         </div>
         <div class="rows">
-          <div class="row"><div class="rt"><span class="name">选择 ISO 或映像</span></div><p class="rd">浏览本地 ISO 或映像文件，识别可选的系统索引与基本信息。</p><p class="hl"><b>亮点</b>索引、架构、版本自动识别，不用手工翻找对照。</p></div>
+          <div class="row"><div class="rt"><span class="name">选择 ISO 或映像</span></div><p class="rd">浏览本地 ISO 或映像文件，识别可选的系统索引与基本信息。</p><p class="hl"><b>亮点</b>索引、架构、版本自动识别，不用手工翻找对照。</p><p class="hl">从无到有，联网状态下可自动从UUP下载并制作需要的ISO镜像<br></p></div>
           <div class="row"><div class="rt"><span class="name">选择或装载映像</span></div><p class="rd">在已识别的映像上完成装载，使后续定制操作可作用于该映像。</p><p class="hl"><b>亮点</b>启动先清理历史残留挂载，脏状态不进入本轮处理。</p></div>
           <div class="row"><div class="rt"><span class="name">去 PShell 右键菜单</span></div><p class="rd">整理开始菜单与右键菜单中的 PowerShell 入口。</p><p class="hl"><b>亮点</b>开始菜单、右键菜单与 WinX 快捷方式三处入口一并整理，不留零散残留。</p></div>
         </div>
@@ -354,7 +354,7 @@ td.note{color:var(--dim);font-size:13px}
           <p>围绕预装应用与系统可选功能，按清单勾选卸载、回退或启用，改动只作用于离线映像。</p>
         </div>
         <div class="rows">
-          <div class="row"><div class="rt"><span class="name">卸载或安装 APPx</span></div><p class="rd">按清单卸载预装应用包，并清理对应残留。</p><p class="hl"><b>亮点</b>真正自选卸载，受限卸载后的残留也能精确清理，不误杀共享依赖的其它应用。</p></div>
+          <div class="row"><div class="rt"><span class="name">卸载或安装 APPx</span></div><p class="rd">按清单卸载预装应用包，并清理对应残留。</p><p class="hl"><b>亮点</b>真正自选卸载，受限卸载后的残留也能精确清理，不误杀共享依赖的其应用。</p></div>
           <div class="row"><div class="rt"><span class="name">移除可选功能</span></div><p class="rd">卸载系统内置的可选功能组件。</p><p class="hl"><b>亮点</b>可选项由目标系统版本自动判定，界面上不摆用不了的选项。</p></div>
           <div class="row"><div class="rt"><span class="name">启用或关闭功能</span></div><p class="rd">按需开启或关闭系统内置功能。</p><p class="hl"><b>亮点</b>内置功能按需开关，全程只改离线映像，不影响本机。</p></div>
           <div class="row"><div class="rt"><span class="name">更新添加 APPx 应用</span></div><p class="rd">比对并集成、更新预置应用包及其依赖。</p><p class="hl"><b>亮点</b>预置应用一键更新；按规范手工加入的应用也能识别并精准匹配依赖、同步更新。</p></div>
@@ -454,8 +454,8 @@ td.note{color:var(--dim);font-size:13px}
       <div class="tool-row"><div class="tn">YCPack</div><p class="td">独立打包工具，由主程序调用，负责映像重命名、纯净导出、标准 ISO / ESD 封装、官方 ESD 转 ISO，以及映像解密与自制映像加密。</p></div>
       <div class="tool-row"><div class="tn">YCTB</div><p class="td">任务栏图标居中与透明的运行时组件，托盘右键开关，随定制映像部署后在目标机运行。</p></div>
       <div class="tool-row"><div class="tn">YCCTX</div><p class="td">内嵌于映像的右键辅助菜单程序。</p></div>
-      <div class="tool-row"><div class="tn">WimMaster</div><p class="td">独家用C++编写的libwim+wimgapi映像工具</p></div>
-      <div class="tool-row"><div class="tn">YcSxSExp</div><p class="td">加密SXS清单提取工具</p></div>
+      <div class="tool-row"><div class="tn">WimMaster</div><p class="td">雨晨 WIM/ESD/SWM 映像工具（图形界面 + 命令行）</p></div>
+      <div class="tool-row"><div class="tn">YcSxSExp</div><p class="td">加密SXS清单提取工具</p><div class="tn" style="color: rgb(43, 125, 230);">YCUUPISO</div><p class="td">雨晨 UupdumpToISO 全版本下载程序</p><div class="tn" style="color: rgb(43, 125, 230);">YCUUP</div><p class="td">雨晨 UupS To ISO 转换程序</p></div>
     </div>
     <p class="tools-note">YCPack 内的处理项依次为：重新命名映像、导出纯净映像、打包标准 ISO、打包标准 ESD、官方 ESD 转 ISO、官方映像解密、自制映像加密。</p>
     <div class="decl">
@@ -575,7 +575,7 @@ td.note{color:var(--dim);font-size:13px}
         <span class="dl-k mono">SYSTEM · 系统</span>
         <h3 class="">雨晨 Windows 11 IoT 企业版 27HX 轻装 29716.1013下载</h3>
         <p>Windows 10 / 11 系统镜像与雨晨自制系统，下载后请先校验再部署。</p>
-        <a class="btn" href="https://b.cloud.189.cn/s/NBF3eufEnyQv" target="_blank" rel="noopener" data-dl="system">打开下载</a>
+        <a class="btn" href="https://b.cloud.189.cn/s/NBF3eufEnyQv" target="_blank" rel="noopener" data-dl="system">打开下载&nbsp; &nbsp;&nbsp;<span style="background-color: rgb(243, 246, 251); color: rgb(107, 114, 128); font-size: 12.5px;" class="">提取码： 8LM6&nbsp;</span></a>
       </div>
     </div>
     <p class="dl-foot">天翼企业云盘分享提取码： 8LM6&nbsp; 链接失效或需要分流请私聊 QQ 371057592。</p>
@@ -583,8 +583,8 @@ td.note{color:var(--dim);font-size:13px}
 
   <section class="sec" id="donors">
     <div class="sec-head"><h2>赞助者名单</h2><span class="hint">感谢每一位让这件事继续做下去的人</span></div>
-    <p style="font-size:14px;max-width:52em;margin:0 0 10px">
-      YCDISM 的程序编写、数据整合一直由雨晨独立花费大量时间、精力与金钱完成；除免费开放外，也需要热心人士、志趣相投者在精神、经济与物质上的支持，才能走向更远、更开放的未来。</p>
+    <p style="font-size:14px;max-width:52em;margin:0 0 10px" class="">
+      YCDISM 的程序编写、数据整合一直由雨晨独立花费大量时间、精力与金钱完成；除免费开放外，需要热心人士、志趣相投的朋友在精神、经济与物质上的支持，才能走向更远、更开放的未来。</p>
     <div class="dlist">
       <div class="ditem"><span class="dn">忠信科技电脑</span><span class="dq">15271658851</span></div>
       <div class="ditem"><span class="dn">安盾网络</span><span class="dq">360311423</span></div>
@@ -610,8 +610,8 @@ td.note{color:var(--dim);font-size:13px}
     <div class="qrcard">
       <img src="assets/ycdism-qr.png" alt="微信赞赏二维码" width="132" height="131" loading="lazy">
       <div>
-        <h3>如果您认可并想帮助雨晨，可随意打赏，雨晨真心表示感谢！</h3>
-        <p>微信扫码即可，金额随意，完全自愿，不影响任何功能与更新。爱心名单会随时补充。</p>
+        <h3 class="">若您认可并支持雨晨可随意，雨晨真心表示感谢！</h3>
+        <p class="">爱心名单定期更新。</p>
       </div>
     </div>
     <p class="donor-note">以上名单按昵称排列，不分先后与赞助额度。<b>感谢以上朋友的大力支持。</b></p>
@@ -620,20 +620,20 @@ td.note{color:var(--dim);font-size:13px}
   <section class="sec" id="faq">
     <div class="sec-head"><h2>常见问题</h2></div>
     <div class="faq">
-      <details>
-        <summary>需要管理员权限吗？<i>＋</i></summary>
+      <details open="">
+        <summary class="">需要管理员权限吗？<i>＋</i></summary>
         <p>绝大多数映像操作需要。程序启动会申请提权，成功后日志里只保留一个权限状态标记；权限不足时会有明确提示，并说明相关操作可能失败。</p>
       </details>
       <details>
         <summary>使用前需要满足什么环境？<i>＋</i></summary>
         <p>使用前请对照官方技术文档确认环境与权限要求，这属于官方规范要求，并非本工具额外索取的特权。</p>
       </details>
-      <details>
-        <summary>会改动当前系统吗？<i>＋</i></summary>
+      <details open="" class="">
+        <summary class="">会改动当前系统吗？<i>＋</i></summary>
         <p>映像相关操作都在离线装载的映像里进行，不改本机。只有明确属于本机的设置项（例如任务栏外观、右键菜单）才会写本机，并保留恢复路径。</p>
       </details>
-      <details>
-        <summary>程序会读取本机信息吗？<i>＋</i></summary>
+      <details open="">
+        <summary class="">程序会读取本机信息吗？<i>＋</i></summary>
         <p>程序不会改写用户当前系统，仅在启动时获取有限信息以匹配对应的工具。打包前会搜索可用分区；找不到时不会自行猜测，会提示先装载映像再打包。</p>
       </details>
     </div>
@@ -775,6 +775,7 @@ td.note{color:var(--dim);font-size:13px}
 
 
 <script async="" src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
+
 
 
 
