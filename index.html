@@ -3,7 +3,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>YCDISM 2026 — Windows 映像制作程序</title>
-<meta name="description" content="YCDISM 2026 是面向 Windows 10/11 的映像装载、定制、精简与优化制作程序，按菜单流程完成离线映像定制与成品输出。">
+<meta name="description" content="YCDISM v2026 主要针对主流 Windows 10/11 的系统或映像进行管理、定制、精简与优化工具，提供菜单自选式操作、完成在线或离线系统的定制。">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232B7DE6'/%3E%3Ctext x='16' y='21' font-family='Microsoft YaHei UI,sans-serif' font-size='14' font-weight='700' fill='%23FFFFFF' text-anchor='middle'%3EYC%3C/text%3E%3C/svg%3E">
 <style>
 :root{
@@ -216,7 +216,7 @@ td.note{color:var(--dim);font-size:13px}
 <div class="topbar">
   <div class="wrap topbar-in">
     <div class="brand">
-      <b>YCDISM</b><span class="ver mono">2026.12.15.0 · 正式版(net)</span>
+      <b>YCDISM</b><span class="ver mono">2026.12.15.0 · 正式版(C#)</span>
     </div>
     <nav class="topacts">
       <a href="#intro">前世今生</a>
@@ -238,8 +238,8 @@ td.note{color:var(--dim);font-size:13px}
       <div class="">
         <p class="tag mono">WINDOWS IMAGE STUDIO · 雨晨绿软</p>
         <h1 class="">YCDISM v2026 C#</h1>
-        <p class="sub">雨晨装载增强精简优化 · 系统制作程序 · Windows 10/11</p>
-        <p class="lead">YCDISM 是 Windows 系统或映像管理、定制、增强、精简、优化、自定义设置一体化的制作工具，实现在部署前完成目标系统的各项个性设置与定制，即将发布C++版本同时支持在线系统。</p>
+        <p class="sub">雨晨 Windows 10X 系统或映像管理</p>
+        <p class="lead">主要针对主流 Windows 10/11 的系统或映像进行管理、定制、精简与优化工具，提供菜单自选式操作、完成在线或离线系统的定制。</p>
         <div class="cta">
           <button class="btn" id="dl-btn" type="button">获取 YCDISM</button>
           <a class="btn ghost" href="#tools">自研工具</a>
@@ -249,14 +249,14 @@ td.note{color:var(--dim);font-size:13px}
       <div class="hero-side">
         <div class="stat"><b class="mono">36 项</b><span>主程序核心功能菜单</span></div>
         <div class="stat"><b class="mono">Win10 / 11</b><span>面向离线映像制作</span></div>
-        <div class="stat"><b class="mono">装载 → 处理 → 输出</b><span>一条链路走完定制流程</span></div>
+        <div class="stat"><b class="mono">联网下载转制ISO镜像 → 装载 → 管理（组件、性能、个性化设置、增强等操作） → 生成全新映像或在线系统立杆见影式设置</b><span>一条链路走完定制流程</span></div>
         <div class="stat"><b class="mono"><span id="busuanzi_value_site_pv">-</span>&nbsp;1013530次访问 · <span id="busuanzi_value_site_uv">-</span>&nbsp;第101<b class="mono" style="color: rgb(31, 41, 55);">353</b>1位访客</b><span class="">本站累计统计，数据来自第三方计数</span></div>
       </div>
     </div>
   </section>
 
   <section class="sec" id="shot">
-    <div class="sec-head"><h2>主界面示意</h2></div>
+    <div class="sec-head"><h2>程序界面</h2></div>
     <figure class="shot">
       <img src="assets/YCDISM.png" alt="YCDISM 2026 正式版 主界面" loading="lazy" class="">
       <figcaption><br></figcaption>
@@ -266,8 +266,8 @@ td.note{color:var(--dim);font-size:13px}
   <section class="sec" id="intro">
     <div class="sec-head"><h2>前世今生</h2><span class="hint">从手工摸索系统，到规范全流程</span></div>
     <p class="tl-lead">
-      YCDISM 是雨晨早期命令行版程序在<em>功能与互动方式上的</em>一次升华。依据二十多年手动与程序化制作、海量测试沉淀下来的积累：程序负责智能判断，最后的决定权仍交给用户。
-      所有能力都建立在<em>遵循官方规范与流程</em>的基础上，再把多年经验叠在规范之内，通过横向、纵向、多层级、多维度的整合，对装载映像做定制、增强、精简、优化与自定义设置，从而轻松完成定制工作。
+      YCDISM 是雨晨早期命令行(cmd)版程序在<em>功能与互动方式上的</em>一次升华。依据二十多年手动与程序化制作、海量测试沉淀下来的积累：程序负责智能判断，最后的决定权仍交给用户。
+      所有能力都建立在<em>遵循官方规范与流程</em>的基础上，再把多年经验叠在规范之内，通过横向、纵向、多层级、多维度的整合，对在线系统或装载映像做定制、增强、精简、优化与自定义设置，从而轻松完成定制工作。
     </p>
     <div class="tl">
       <div class="tl-item">
@@ -314,7 +314,7 @@ td.note{color:var(--dim);font-size:13px}
   </section>
 
   <section class="sec" id="facts">
-    <div class="sec-head"><h2>YCDISM 能做什么</h2><span class="hint">装载 → 处理 → 打包，一条链路走完</span></div>
+    <div class="sec-head"><h2>YCDISM 能做什么</h2><span class="hint">联网下载转制ISO镜像 → 装载 → 处理 → 打包，一条链路走完</span></div>
     <div class="facts">
       <div>
         <h3>装载与卸载</h3>
@@ -341,7 +341,7 @@ td.note{color:var(--dim);font-size:13px}
           <p>从本地选择映像或安装镜像，识别其中的系统索引与版本信息，完成装载后进入可定制状态。</p>
         </div>
         <div class="rows">
-          <div class="row"><div class="rt"><span class="name">选择 ISO 或映像</span></div><p class="rd">浏览本地 ISO 或映像文件，识别可选的系统索引与基本信息。</p><p class="hl"><b>亮点</b>索引、架构、版本自动识别，不用手工翻找对照。</p><p class="hl">从无到有，联网状态下可自动从UUP下载并制作需要的ISO镜像<br></p></div>
+          <div class="row"><div class="rt"><span class="name">选择 ISO 或映像</span></div><p class="rd">浏览本地 ISO 或映像文件或直接全新生成ISO镜像，识别可选的系统索引与基本信息。</p><p class="hl"><b>亮点</b>索引、架构、版本自动识别，不用手工翻找对照。</p><p class="hl">从无到有，联网状态下可自动从UUP下载并制作需要的ISO镜像<br></p></div>
           <div class="row"><div class="rt"><span class="name">选择或装载映像</span></div><p class="rd">在已识别的映像上完成装载，使后续定制操作可作用于该映像。</p><p class="hl"><b>亮点</b>启动先清理历史残留挂载，脏状态不进入本轮处理。</p></div>
           <div class="row"><div class="rt"><span class="name">去 PShell 右键菜单</span></div><p class="rd">整理开始菜单与右键菜单中的 PowerShell 入口。</p><p class="hl"><b>亮点</b>开始菜单、右键菜单与 WinX 快捷方式三处入口一并整理，不留零散残留。</p></div>
         </div>
@@ -375,7 +375,7 @@ td.note{color:var(--dim);font-size:13px}
       <div class="group">
         <div class="group-head">
           <div class="gh-top"><span class="gno">04</span><span class="gn">系统精简与移除</span></div>
-          <p>针对不再需要的内置组件、应用、字体与残留进行精简；带风险标记的项需谨慎确认后执行。</p>
+          <p>针对不再需要的内置组件、应用、字体与残留进行精简，并提供系统玩家级极简功能。</p>
         </div>
         <div class="rows">
           <div class="row"><div class="rt"><span class="name">清理压缩映像存储</span></div><p class="rd">清理映像压缩存储中的失效残留。</p><p class="hl"><b>亮点</b>只清失效残留，正常装载的映像不受影响。</p></div>
@@ -384,7 +384,7 @@ td.note{color:var(--dim);font-size:13px}
           <div class="row"><div class="rt"><span class="name">精简或集成 Edge</span></div><p class="rd">精简浏览器组件，或按需要集成当前浏览器映像。</p><p class="hl"><b>亮点</b>既可精简，也能一键更新并把当前系统浏览器映像捕获回装载映像，真正完成更新目的。</p></div>
           <div class="row"><div class="rt"><span class="name">卸载 Cortana</span></div><p class="rd">移除语音助手组件。</p><p class="hl"><b>亮点</b>定向移除语音助手组件，处理范围干净可控。</p></div>
           <div class="row"><div class="rt"><span class="name">精简 Assembly</span></div><p class="rd">精简程序集目录中的冗余内容。</p><p class="hl"><b>亮点</b>程序集目录冗余定向瘦身，不动必要文件。</p></div>
-          <div class="row"><div class="rt"><span class="name">精简 SystemAppx</span><span class="badge">风险项</span></div><p class="rd">精简系统内置应用。</p><p class="hl"><b>亮点</b>系统内置应用按需精简，共享依赖受保护。</p></div>
+          <div class="row"><div class="rt"><span class="name">精简 SystemApps</span><span class="badge">风险项</span></div><p class="rd">精简系统内置应用。</p><p class="hl"><b>亮点</b>系统内置应用按需精简，共享依赖受保护。</p></div>
           <div class="row"><div class="rt"><span class="name">添加或恢复小程序</span></div><p class="rd">添加或恢复经典小程序组件。</p><p class="hl"><b>亮点</b>被裁掉的经典小程序组件可按需补回。</p></div>
           <div class="row"><div class="rt"><span class="name">精简 Font 字体</span></div><p class="rd">精简多余字体。</p><p class="hl"><b>亮点</b>多余字体定向剔除，控制映像体积。</p></div>
           <div class="row"><div class="rt"><span class="name">自选移除卸载组件</span><span class="badge">风险项</span></div><p class="rd">自选卸载指定存储组件。</p><p class="hl"><b>亮点</b>自选卸载存储组件，共享依赖不误删。</p></div>
@@ -454,7 +454,7 @@ td.note{color:var(--dim);font-size:13px}
       <div class="tool-row"><div class="tn">YCTB</div><p class="td">任务栏图标居中与透明的运行时组件，托盘右键开关，随定制映像部署后在目标机运行。</p></div>
       <div class="tool-row"><div class="tn">YCCTX</div><p class="td">内嵌于映像的右键辅助菜单程序。</p></div>
       <div class="tool-row"><div class="tn">WimMaster</div><p class="td">雨晨 WIM/ESD/SWM 映像工具（图形界面 + 命令行）</p></div>
-      <div class="tool-row"><div class="tn">YcSxSExp</div><p class="td">加密SXS清单提取工具</p><div class="tn" style="color: rgb(43, 125, 230);">YCUUPISO</div><p class="td">雨晨 MS_WSUPToISO 全版本下载程序</p><div class="tn" style="color: rgb(43, 125, 230);">YCUUP</div><p class="td">雨晨 UupS To ISO 转换程序</p></div>
+      <div class="tool-row"><div class="tn">YcSxSExp</div><p class="td">加密SXS清单提取工具</p><div class="tn" style="color: rgb(43, 125, 230);">YCUUPISO</div><p class="td">雨晨 MS WSUP ToISO 全版本下载程序</p><div class="tn" style="color: rgb(43, 125, 230);">YCUUP</div><p class="td">雨晨 UupS To ISO 转换程序</p></div>
     </div>
     <p class="tools-note">YCPack 内的处理项依次为：重新命名映像、导出纯净映像、打包标准 ISO、打包标准 ESD、官方 ESD 转 ISO、官方映像解密、自制映像加密。</p>
     <div class="decl">
@@ -619,7 +619,7 @@ td.note{color:var(--dim);font-size:13px}
   <section class="sec" id="guestbook">
     <div class="sec-head"><h2>留言板</h2><span class="hint">用 GitHub 账号登录后即可留言，内容保存在本仓库的 Discussions</span></div>
     <div class="gb-wrap">
-      <div class="gb-box" id="giscus-box"><script src="https://giscus.app/client.js" async="" crossorigin="anonymous" data-repo="YCDISM2026/ycdism2026.github.io" data-repo-id="R_kgDOVpfhkg" data-category="Announcements" data-category-id="DIC_kwDOVpfhkg4DL1QF" data-mapping="pathname" data-strict="0" data-reactions-enabled="1" data-emit-metadata="0" data-input-position="top" data-theme="light" data-lang="zh-CN"></script><div class="giscus"><iframe class="giscus-frame" title="Comments" scrolling="no" allow="clipboard-write" src="https://giscus.app/zh-CN/widget?origin=file%3A%2F%2F%2FE%3A%2FYCDISM%2520C%2523%2F%25E7%25BC%2596%25E8%25BE%2591%25E5%258F%2591%25E5%25B8%2583%25E5%2599%25A8.html&amp;session=&amp;theme=light&amp;reactionsEnabled=1&amp;emitMetadata=0&amp;inputPosition=top&amp;repo=YCDISM2026%2Fycdism2026.github.io&amp;repoId=R_kgDOVpfhkg&amp;category=Announcements&amp;categoryId=DIC_kwDOVpfhkg4DL1QF&amp;strict=0&amp;description=YCDISM+2026+%E6%98%AF%E9%9D%A2%E5%90%91+Windows+10%2F11+%E7%9A%84%E6%98%A0%E5%83%8F%E8%A3%85%E8%BD%BD%E3%80%81%E5%AE%9A%E5%88%B6%E3%80%81%E7%B2%BE%E7%AE%80%E4%B8%8E%E4%BC%98%E5%8C%96%E5%88%B6%E4%BD%9C%E7%A8%8B%E5%BA%8F%EF%BC%8C%E6%8C%89%E8%8F%9C%E5%8D%95%E6%B5%81%E7%A8%8B%E5%AE%8C%E6%88%90%E7%A6%BB%E7%BA%BF%E6%98%A0%E5%83%8F%E5%AE%9A%E5%88%B6%E4%B8%8E%E6%88%90%E5%93%81%E8%BE%93%E5%87%BA%E3%80%82&amp;backLink=file%3A%2F%2F%2FE%3A%2FYCDISM%2520C%2523%2F%25E7%25BC%2596%25E8%25BE%2591%25E5%258F%2591%25E5%25B8%2583%25E5%2599%25A8.html&amp;term=E%3A%2FYCDISM%2520C%2523%2F%25E7%25BC%2596%25E8%25BE%2591%25E5%258F%2591%25E5%25B8%2583%25E5%2599%25A8" style=""></iframe></div></div>
+      <div class="gb-box" id="giscus-box"><script src="https://giscus.app/client.js" async="" crossorigin="anonymous" data-repo="YCDISM2026/ycdism2026.github.io" data-repo-id="R_kgDOVpfhkg" data-category="Announcements" data-category-id="DIC_kwDOVpfhkg4DL1QF" data-mapping="pathname" data-strict="0" data-reactions-enabled="1" data-emit-metadata="0" data-input-position="top" data-theme="light" data-lang="zh-CN"></script><div class="giscus"><iframe class="giscus-frame" title="Comments" scrolling="no" allow="clipboard-write" src="https://giscus.app/zh-CN/widget?origin=file%3A%2F%2F%2FE%3A%2FYCDISM%2520C%2523%2F%25E7%25BC%2596%25E8%25BE%2591%25E5%258F%2591%25E5%25B8%2583%25E5%2599%25A8.html&amp;session=&amp;theme=light&amp;reactionsEnabled=1&amp;emitMetadata=0&amp;inputPosition=top&amp;repo=YCDISM2026%2Fycdism2026.github.io&amp;repoId=R_kgDOVpfhkg&amp;category=Announcements&amp;categoryId=DIC_kwDOVpfhkg4DL1QF&amp;strict=0&amp;description=YCDISM+v2026+%E4%B8%BB%E8%A6%81%E9%92%88%E5%AF%B9%E4%B8%BB%E6%B5%81+Windows+10%2F11+%E7%9A%84%E7%B3%BB%E7%BB%9F%E6%88%96%E6%98%A0%E5%83%8F%E8%BF%9B%E8%A1%8C%E7%AE%A1%E7%90%86%E3%80%81%E5%AE%9A%E5%88%B6%E3%80%81%E7%B2%BE%E7%AE%80%E4%B8%8E%E4%BC%98%E5%8C%96%E5%B7%A5%E5%85%B7%EF%BC%8C%E6%8F%90%E4%BE%9B%E8%8F%9C%E5%8D%95%E8%87%AA%E9%80%89%E5%BC%8F%E6%93%8D%E4%BD%9C%E3%80%81%E5%AE%8C%E6%88%90%E5%9C%A8%E7%BA%BF%E6%88%96%E7%A6%BB%E7%BA%BF%E7%B3%BB%E7%BB%9F%E7%9A%84%E5%AE%9A%E5%88%B6%E3%80%82&amp;backLink=file%3A%2F%2F%2FE%3A%2FYCDISM%2520C%2523%2F%25E7%25BC%2596%25E8%25BE%2591%25E5%258F%2591%25E5%25B8%2583%25E5%2599%25A8.html&amp;term=E%3A%2FYCDISM%2520C%2523%2F%25E7%25BC%2596%25E8%25BE%2591%25E5%258F%2591%25E5%25B8%2583%25E5%2599%25A8" style=""></iframe></div></div>
     </div>
     <p class="gb-note">留言会公开显示在 GitHub Discussions 中，请不要填写手机号、邮箱等隐私信息；与主题无关或广告内容会被清理。</p>
   </section>
@@ -752,6 +752,7 @@ td.note{color:var(--dim);font-size:13px}
 
 
 <script async="" src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
+
 
 
 
