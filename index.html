@@ -216,7 +216,7 @@ td.note{color:var(--dim);font-size:13px}
 <div class="topbar">
   <div class="wrap topbar-in">
     <div class="brand">
-      <b>YCDISM</b><span class="ver mono">2026.12.27.0 · 正式版</span>
+      <b>YCDISM</b><span class="ver mono">2026.12.29.0 · 正式版</span>
     </div>
     <nav class="topacts">
       <a href="#intro">前世今生</a>
@@ -250,7 +250,7 @@ td.note{color:var(--dim);font-size:13px}
         <div class="stat"><b class="mono">36 项</b><span>主程序核心功能菜单</span></div>
         <div class="stat"><b class="mono">Win10 / 11</b><span>面向离线映像制作</span></div>
         <div class="stat"><b class="mono">联网下载转制ISO镜像 → 装载 → 管理（组件、性能、个性化设置、增强等操作） → 生成全新映像或在线系统立杆见影式设置</b><span>一条链路走完定制流程</span></div>
-        <div class="stat"><b class="mono"><span id="busuanzi_value_site_pv">-</span>&nbsp;1171512次访问 · <span id="busuanzi_value_site_uv">-</span>&nbsp;第<b class="mono" style="color: rgb(31, 41, 55);">117151</b>3位访客</b><span class="">本站累计统计，数据来自第三方计数</span></div>
+        <div class="stat"><b class="mono"><span id="busuanzi_value_site_pv">-</span>&nbsp;1321083次访问 · <span id="busuanzi_value_site_uv">-</span>&nbsp;第<b class="mono" style="color: rgb(31, 41, 55);">132108</b>3位访客</b><span class="">本站累计统计，数据来自第三方计数</span></div>
       </div>
     </div>
   </section>
@@ -395,7 +395,7 @@ td.note{color:var(--dim);font-size:13px}
           <div class="row"><div class="rt"><span class="name">精简 SystemApps</span><span class="badge">风险项</span></div><p class="rd">精简系统内置应用。</p><p class="hl"><b>亮点</b>系统内置应用按需精简，共享依赖受保护。</p></div>
           <div class="row"><div class="rt"><span class="name">添加或恢复小程序</span></div><p class="rd">添加或恢复经典小程序组件。</p><p class="hl"><b>亮点</b>被裁掉的经典小程序组件可按需补回。</p></div>
           <div class="row"><div class="rt"><span class="name">精简 Font 字体</span></div><p class="rd">精简多余字体。</p><p class="hl"><b>亮点</b>多余字体定向剔除，控制映像体积。</p></div>
-          <div class="row"><div class="rt"><span class="name">自选移除卸载组件</span><span class="badge">风险项</span></div><p class="rd">自选卸载指定存储组件。</p><p class="hl"><b>亮点</b>自选卸载存储组件，共享依赖不误删。</p></div>
+          <div class="row"><div class="rt"><span class="name">组件管理</span><span class="badge">风险项</span></div><p class="rd">列出映像全部组件包，主包可展开多重子包，单击行即勾选，勾选后卸载。</p><p class="hl"><b>亮点</b>清单取自 servicing\Packages 全部 .mum，主包带「+」逐级展开子包；主包单选、子包可多选（主包整族全勾→全族落注册表只卸主包，只勾部分子包→注册表与卸载都只动这些子包）；卸载先落 CBS 注册表标记（未登记的不凭空建键）再交给 DISM，失败自动转物理移除；「包透视」把后续两重操作摊开看——注册表怎么落标记、Packages/WinSxS/Manifests 会删哪些。</p></div>
           <div class="row"><div class="rt"><span class="name">WinSxS 库精简</span><span class="badge">风险项</span></div><p class="rd">精简组件存储。</p><p class="hl"><b>亮点</b>组件库定向精简，在保留可用组件的前提下压缩存储。</p></div>
           <div class="row"><div class="rt"><span class="name">特殊处理组件</span><span class="badge">风险项</span></div><p class="rd">对特殊补丁与组件做专项清理。</p><p class="hl"><b>亮点</b>除自身操作残留外，也能清理其它工具制作映像留下的残留，相当于在完整组件存储状态下执行移除。</p></div>
         </div>
@@ -407,7 +407,7 @@ td.note{color:var(--dim);font-size:13px}
           <p>处理设备驱动、主题图标、策略项与安装密钥，使定制后的系统更贴合使用习惯。</p>
         </div>
         <div class="rows">
-          <div class="row"><div class="rt"><span class="name">安装已知设备驱动</span></div><p class="rd">导入常用设备驱动到映像。</p><p class="hl"><b>亮点</b>常用驱动批量带入映像，部署后即带驱动、免再逐台安装。</p></div>
+          <div class="row"><div class="rt"><span class="name">驱动管理</span></div><p class="rd">列出映像内驱动包，按需添加、删除、导出。</p><p class="hl"><b>亮点</b>驱动器清单可勾选查看详情，第三方驱动可整体导出，内置驱动可按需隐藏，删除前二次确认。</p></div>
           <div class="row"><div class="rt"><span class="name">卸载非内置驱动</span></div><p class="rd">移除非系统自带的驱动。</p><p class="hl"><b>亮点</b>只剔除非系统自带驱动，内置驱动保持不动。</p></div>
           <div class="row"><div class="rt"><span class="name">替换美化主题图标</span></div><p class="rd">替换主题与图标资源。</p><p class="hl"><b>亮点</b>主题与图标资源整体替换，外观风格一次统一。</p></div>
           <div class="row"><div class="rt"><span class="name">低版本加组策略</span></div><p class="rd">为低版本系统补齐组策略项。</p><p class="hl"><b>亮点</b>低版本系统也能补齐对应的组策略项，缩小版本间差距。</p></div>
@@ -434,7 +434,7 @@ td.note{color:var(--dim);font-size:13px}
           <p>从映像中提取指定组件，按规范结构整理成可复用的封包。</p>
         </div>
         <div class="rows">
-          <div class="row"><div class="rt"><span class="name">制作提取组件封包</span></div><p class="rd">从映像中提取指定组件，按官方包结构整理成封包。</p><p class="hl"><b>亮点</b>沿引用关系完整并入清单、子包与载荷，备份副本一并收录，封包结构与官方特征包一致，可直接安装复用。</p></div>
+          <div class="row"><div class="rt"><span class="name">制作提取组件封包</span></div><p class="rd">从映像中提取指定组件，按官方包结构整理成封包。</p><p class="hl"><b>亮点</b>清单只列中性包与架构变体（纯语言包不单列，按映像统计有几百个），一次单选一个组件即精准提取一组：组内每个身份各出一个同名 CAB（x86 通常 2 个＝中性＋%MUI%，x64 通常 3 个＝amd64＋wow64＋%MUI%），与 CMD 菜单28 的 SxSExtract 逐文件一致；沿引用关系递归并入清单、子包与载荷，不漏不多，提取一次即得可直接安装复用的整组封包。</p></div>
         </div>
       </div>
 
@@ -760,6 +760,7 @@ td.note{color:var(--dim);font-size:13px}
 
 
 <script async="" src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
+
 
 
 
